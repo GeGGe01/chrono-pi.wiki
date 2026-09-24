@@ -136,7 +136,9 @@ Det är Tågrälssatsen III.
 ## Referenser och proveniens
 
 <a name="ref-1"></a>**[1]** T. M. Apostol, *Introduction to Analytic Number Theory*, Springer, 1976. Generaliserad CRT och kongruenskompatibilitet. [↩](#cite-1)
+
 **[2]** Historiskt original: https://www.flashback.org/sp95735269
+
 **[3]** Relevant implementation: https://github.com/GeGGe01/chrono-pi/blob/1f77a11c6603dfbb2f4e05f1721a95767732e97b/packages/engine/src/residue/crt.ts
 
 ---

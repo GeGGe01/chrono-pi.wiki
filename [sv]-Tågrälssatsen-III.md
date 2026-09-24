@@ -182,8 +182,11 @@ $$
 ## Referenser och proveniens
 
 <a name="ref-1"></a>**[1]** T. M. Apostol, *Introduction to Analytic Number Theory*, Springer, 1976. Kongruenser och CRT-bijectionen. [↩](#cite-1)
+
 **[2]** Historiskt original: https://www.flashback.org/sp95742595
+
 **[3]** Vittnesenumerering: https://github.com/GeGGe01/chrono-pi/blob/1f77a11c6603dfbb2f4e05f1721a95767732e97b/packages/engine/src/residue/witness.ts
+
 **[4]** Oberoende verifiering: https://github.com/GeGGe01/chrono-pi/blob/1f77a11c6603dfbb2f4e05f1721a95767732e97b/packages/engine/src/residue/verify.ts
 
 ---

@@ -192,10 +192,15 @@ Det är inte den fulla dynamiska satsen, eftersom kalenderträffar inte förbruk
 ## Prior art och referenser
 
 <a name="ref-1"></a>**[1]** C. Baier & J.-P. Katoen, *Principles of Model Checking*, MIT Press, 2008. Finite-state transition systems, reachability och liveness. [↩](#cite-1)
+
 <a name="ref-2"></a>**[2]** R. Tarjan, “Depth-First Search and Linear Graph Algorithms”, *SIAM Journal on Computing* 1(2), 1972, 146–160. DOI: 10.1137/0201010. [↩](#cite-2)
+
 <a name="ref-3"></a>**[3]** M. A. Berger, A. Felzenbaum & A. S. Fraenkel, “Lattice parallelotopes and disjoint covering systems”, *Discrete Mathematics* 65(1), 1987, 23–46. [↩](#cite-3)
+
 <a name="ref-4"></a>**[4]** A. Kawamura & Y. Kobayashi, “A Computer-Assisted Proof of the Optimal Density Bound for Pinwheel Covering”, ESA 2026, LIPIcs 388, Article 83. DOI: 10.4230/LIPIcs.ESA.2026.83. [↩](#cite-4)
+
 **[5]** Y. Kobayashi, B. Lin & J. Swernofsky, “Hardness and fixed parameter tractability for pinwheel scheduling problems”, *Theoretical Computer Science* 1077 (2026), 115998.
+
 **[6]** Historiska original: https://www.flashback.org/sp95761587 , https://www.flashback.org/sp95761781 , https://www.flashback.org/sp95794353
 
 ### Avgränsning

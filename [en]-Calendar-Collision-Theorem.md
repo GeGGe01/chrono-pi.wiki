@@ -164,9 +164,13 @@ The Calendar Collision Theorem is therefore the two-system case of a more genera
 ## References and provenance
 
 <a name="ref-1"></a>**[1]** T. M. Apostol, *Introduction to Analytic Number Theory*, Springer, 1976. Congruences, Bézout's identity, and CRT. [↩](#cite-1)
+
 <a name="ref-2"></a>**[2]** E. M. Reingold & N. Dershowitz, *Calendrical Calculations: The Ultimate Edition*, Cambridge University Press, 2018. [↩](#cite-2)
+
 **[3]** Historical origins: https://www.flashback.org/sp95159861 and https://www.flashback.org/sp95160335
+
 **[4]** CRT implementation: https://github.com/GeGGe01/chrono-pi/blob/1f77a11c6603dfbb2f4e05f1721a95767732e97b/packages/engine/src/residue/crt.ts
+
 **[5]** Gear compilation: https://github.com/GeGGe01/chrono-pi/blob/1f77a11c6603dfbb2f4e05f1721a95767732e97b/packages/engine/src/residue/compile.ts
 
 ---

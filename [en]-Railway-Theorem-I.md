@@ -180,8 +180,11 @@ Railway Theorem I gives the capacity condition. Railway Theorem II determines wh
 ## References and provenance
 
 <a name="ref-1"></a>**[1]** D. B. West, *Introduction to Graph Theory*, 2nd ed., Prentice Hall, 2001. Conflict graphs and chromatic number. [↩](#cite-1)
+
 **[2]** Historical origin: https://www.flashback.org/sp95456759
+
 **[3]** Prior-art discussion attached to the original: https://www.flashback.org/sp95742623
+
 **[4]** Operationalization of periods/residues: https://github.com/GeGGe01/chrono-pi
 
 ---

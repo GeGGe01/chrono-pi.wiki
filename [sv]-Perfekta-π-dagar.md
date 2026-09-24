@@ -61,7 +61,9 @@ De är inte värdeomdömen. Ett dygn får fler samtidiga läsningar, inte högre
 ## Referenser och proveniens
 
 <a name="ref-1"></a>**[1]** E. M. Reingold & N. Dershowitz, *Calendrical Calculations: The Ultimate Edition*, Cambridge University Press, 2018. [↩](#cite-1)
+
 **[2]** Historiskt original: https://www.flashback.org/sp95150062
+
 **[3]** Implementation och läsregler: https://github.com/GeGGe01/chrono-pi
 
 ---
