@@ -33,7 +33,7 @@ $$
 
 för alla $i,j\in J$.
 
-När en sådan resttupel finns ger den generaliserade kinesiska restsatsen ett gemensamt heltal $t$ som uppfyller
+När en sådan resttupel finns ger den generaliserade kinesiska restsatsen ett gemensamt heltal $t$ [1] som uppfyller
 
 $$
 t\equiv a_i\pmod{P_i}
@@ -135,6 +135,10 @@ Det är Tågrälssatsen III.
 
 ## Referenser och proveniens
 
-- T. M. Apostol, *Introduction to Analytic Number Theory*, Springer, 1976. Generaliserad CRT och kongruenskompatibilitet.
-- Historiskt original: https://www.flashback.org/sp95735269
-- Relevant implementation: https://github.com/GeGGe01/chrono-pi/blob/1f77a11c6603dfbb2f4e05f1721a95767732e97b/packages/engine/src/residue/crt.ts
+1. T. M. Apostol, *Introduction to Analytic Number Theory*, Springer, 1976. Generaliserad CRT och kongruenskompatibilitet.
+2. Historiskt original: https://www.flashback.org/sp95735269
+3. Relevant implementation: https://github.com/GeGGe01/chrono-pi/blob/1f77a11c6603dfbb2f4e05f1721a95767732e97b/packages/engine/src/residue/crt.ts
+
+---
+
+**Föregående:** [Tågrälssatsen I]([sv]-Tågrälssatsen-I) · **Nästa:** [Tågrälssatsen III]([sv]-Tågrälssatsen-III)

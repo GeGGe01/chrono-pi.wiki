@@ -48,7 +48,7 @@ $$
 a\equiv b\pmod d.
 $$
 
-Detta är exakt kompatibilitetsvillkoret i den generaliserade kinesiska restsatsen.
+Detta är exakt kompatibilitetsvillkoret i den generaliserade kinesiska restsatsen. [1]
 
 För varje kompatibelt par $(a,b)$ finns en entydig vittnesklass modulo $L$:
 
@@ -81,7 +81,7 @@ $$
 
 för heltal $x,y$.
 
-Bézouts identitet säger att detta är möjligt om och endast om
+Bézouts identitet säger att detta är möjligt om och endast om [1]
 
 $$
 \gcd(P,Q)\mid C.
@@ -109,7 +109,7 @@ $$
 
 ## Gregoriansk och tabulär Hijri
 
-I den specificerade modellen används den gregorianska 400-årscykeln och den tabulära Hijri-kalenderns effektiva mönsterperiod för ett tvåsiffrigt årtal.
+I den specificerade modellen används den gregorianska 400-årscykeln och den tabulära Hijri-kalenderns effektiva mönsterperiod för ett tvåsiffrigt årtal. [2]
 
 För π-läsningen med årtal som slutar på 15 är de effektiva dygnsperioderna
 
@@ -189,8 +189,12 @@ Och när vittnesklassen väl är känd behöver tiden inte skannas dag för dag.
 
 ## Referenser och proveniens
 
-- T. M. Apostol, *Introduction to Analytic Number Theory*, Springer, 1976. Bakgrund för kongruenser, Bézouts identitet och kinesiska restsatsen.
-- E. M. Reingold & N. Dershowitz, *Calendrical Calculations: The Ultimate Edition*, Cambridge University Press, 2018.
-- Historiska original: https://www.flashback.org/sp95159861 och https://www.flashback.org/sp95160335
-- CRT-implementation: https://github.com/GeGGe01/chrono-pi/blob/1f77a11c6603dfbb2f4e05f1721a95767732e97b/packages/engine/src/residue/crt.ts
-- Gear-kompilering: https://github.com/GeGGe01/chrono-pi/blob/1f77a11c6603dfbb2f4e05f1721a95767732e97b/packages/engine/src/residue/compile.ts
+1. T. M. Apostol, *Introduction to Analytic Number Theory*, Springer, 1976. Kongruenser, Bézouts identitet och CRT.
+2. E. M. Reingold & N. Dershowitz, *Calendrical Calculations: The Ultimate Edition*, Cambridge University Press, 2018.
+3. Historiska original: https://www.flashback.org/sp95159861 och https://www.flashback.org/sp95160335
+4. CRT-implementation: https://github.com/GeGGe01/chrono-pi/blob/1f77a11c6603dfbb2f4e05f1721a95767732e97b/packages/engine/src/residue/crt.ts
+5. Gear-kompilering: https://github.com/GeGGe01/chrono-pi/blob/1f77a11c6603dfbb2f4e05f1721a95767732e97b/packages/engine/src/residue/compile.ts
+
+---
+
+**Föregående:** [Perfekta π-dagar]([sv]-Perfekta-π-dagar) · **Nästa:** [Tågrälssatsen I]([sv]-Tågrälssatsen-I)

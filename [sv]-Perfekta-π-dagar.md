@@ -34,7 +34,7 @@ Reglerna ska vara deklarerade före sökningen. Annars kan man formattera fram d
 
 Samma JDN kan ha olika datumetiketter i olika kalendrar.
 
-Det innebär att två kalenderträffar kan vara olika som text men identiska som absolut dygn. Chrono-pi behandlar därför kalendern som en läsning ovanpå JDN, inte som själva tidsaxeln.
+Det innebär att två kalenderträffar kan vara olika som text men identiska som absolut dygn. Chrono-pi behandlar därför kalendern som en läsning ovanpå JDN, inte som själva tidsaxeln. [1]
 
 ## Från datum till periodicitet
 
@@ -60,6 +60,10 @@ De är inte värdeomdömen. Ett dygn får fler samtidiga läsningar, inte högre
 
 ## Referenser och proveniens
 
-- E. M. Reingold & N. Dershowitz, *Calendrical Calculations: The Ultimate Edition*, Cambridge University Press, 2018.
-- Historiskt original: https://www.flashback.org/sp95150062
-- Implementation och läsregler: https://github.com/GeGGe01/chrono-pi
+1. E. M. Reingold & N. Dershowitz, *Calendrical Calculations: The Ultimate Edition*, Cambridge University Press, 2018.
+2. Historiskt original: https://www.flashback.org/sp95150062
+3. Implementation och läsregler: https://github.com/GeGGe01/chrono-pi
+
+---
+
+**Nästa:** [Kalenderkrockssatsen]([sv]-Kalenderkrockssatsen)

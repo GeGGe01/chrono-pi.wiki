@@ -4,6 +4,8 @@ Tågrälssatsen III identifierar det ändliga objekt som ligger bakom en periodi
 
 I stället för att skanna en hel supercykel räknar man de koherenta resttupeler som faktiskt kan motsvara gemensamma tidpunkter.
 
+![Vittnesrummet — från aktiva rester via gcd-kompatibilitet och CRT till vittnesklasser](https://raw.githubusercontent.com/GeGGe01/chrono-pi/wiki-canonical/wiki/assets/witness-space.svg)
+
 ## Två mängder
 
 Välj en mängd periodiska system $J$ med perioder $P_i$ och aktiva restmängder $A_i$.
@@ -17,26 +19,13 @@ $$
 Låt $C_J$ vara mängden koherenta aktiva resttupeler:
 
 $$
-C_J=
-\left\{
-(a_i):
-a_i\in A_i
-\text{ och }
-a_i\equiv a_j
-\pmod{\gcd(P_i,P_j)}
-\text{ för alla }i,j
-\right\}.
+C_J=\{(a_i): a_i\in A_i,\ a_i\equiv a_j\pmod{\gcd(P_i,P_j)}\text{ för alla }i,j\}.
 $$
 
 Låt $W_J$ vara de faktiska gemensamma vittnena modulo supercykeln:
 
 $$
-W_J=
-\left\{
-t\in\mathbb Z/L_J:
-t\bmod P_i\in A_i
-\text{ för alla }i\in J
-\right\}.
+W_J=\{t\in\mathbb Z/L_J: t\bmod P_i\in A_i\text{ för alla }i\in J\}.
 $$
 
 ## Satsen
@@ -71,7 +60,7 @@ Alltså är $t$ och $t'$ samma punkt modulo $L_J$.
 
 Varje tupel i $C_J$ uppfyller de parvisa gcd-villkoren.
 
-Generaliserad CRT ger därför exakt en lösningsklass modulo $L_J$.
+Generaliserad CRT ger därför exakt en lösningsklass modulo $L_J$. [1]
 
 ## Antalet vittnen
 
@@ -192,7 +181,11 @@ $$
 
 ## Referenser och proveniens
 
-- T. M. Apostol, *Introduction to Analytic Number Theory*, Springer, 1976. Kongruenser och CRT-bijectionen.
-- Historiskt original: https://www.flashback.org/sp95742595
-- Vittnesenumerering: https://github.com/GeGGe01/chrono-pi/blob/1f77a11c6603dfbb2f4e05f1721a95767732e97b/packages/engine/src/residue/witness.ts
-- Oberoende verifiering: https://github.com/GeGGe01/chrono-pi/blob/1f77a11c6603dfbb2f4e05f1721a95767732e97b/packages/engine/src/residue/verify.ts
+1. T. M. Apostol, *Introduction to Analytic Number Theory*, Springer, 1976. Kongruenser och CRT-bijectionen.
+2. Historiskt original: https://www.flashback.org/sp95742595
+3. Vittnesenumerering: https://github.com/GeGGe01/chrono-pi/blob/1f77a11c6603dfbb2f4e05f1721a95767732e97b/packages/engine/src/residue/witness.ts
+4. Oberoende verifiering: https://github.com/GeGGe01/chrono-pi/blob/1f77a11c6603dfbb2f4e05f1721a95767732e97b/packages/engine/src/residue/verify.ts
+
+---
+
+**Föregående:** [Tågrälssatsen II]([sv]-Tågrälssatsen-II) · **Nästa:** [The Flashback Theorem]([sv]-The-Flashback-Theorem)

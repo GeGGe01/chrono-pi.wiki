@@ -4,6 +4,8 @@ Railway Theorem III identifies the finite object underlying a periodic simultane
 
 Instead of scanning an entire supercycle, one counts the coherent residue tuples that can actually correspond to common times.
 
+![Witness space — active residues through gcd compatibility and CRT to witness classes](https://raw.githubusercontent.com/GeGGe01/chrono-pi/wiki-canonical/wiki/assets/witness-space.svg)
+
 ## Two sets
 
 Choose a family $J$ of periodic systems with periods $P_i$ and active residue sets $A_i$.
@@ -17,26 +19,13 @@ $$
 Let $C_J$ be the set of coherent active residue tuples:
 
 $$
-C_J=
-\left\{
-(a_i):
-a_i\in A_i
-\text{ and }
-a_i\equiv a_j
-\pmod{\gcd(P_i,P_j)}
-\text{ for all }i,j
-\right\}.
+C_J=\{(a_i): a_i\in A_i,\ a_i\equiv a_j\pmod{\gcd(P_i,P_j)}\text{ for all }i,j\}.
 $$
 
 Let $W_J$ be the actual common witnesses modulo the supercycle:
 
 $$
-W_J=
-\left\{
-t\in\mathbb Z/L_J:
-t\bmod P_i\in A_i
-\text{ for every }i\in J
-\right\}.
+W_J=\{t\in\mathbb Z/L_J: t\bmod P_i\in A_i\text{ for every }i\in J\}.
 $$
 
 ## The theorem
@@ -55,7 +44,7 @@ $$
 
 If two times have the same residue modulo every $P_i$, their difference is divisible by $L_J$, so the map is injective.
 
-Every coherent tuple satisfies the generalized CRT compatibility conditions, so it determines one solution class modulo $L_J$; hence the map is surjective.
+Every coherent tuple satisfies the generalized CRT compatibility conditions, so it determines one solution class modulo $L_J$; hence the map is surjective. [1]
 
 ## Counting witnesses
 
@@ -131,7 +120,11 @@ Railway Theorem I can then take the maximum over simultaneities that actually ex
 
 ## References and provenance
 
-- T. M. Apostol, *Introduction to Analytic Number Theory*, Springer, 1976. Congruences and the CRT bijection.
-- Historical origin: https://www.flashback.org/sp95742595
-- Witness enumeration: https://github.com/GeGGe01/chrono-pi/blob/1f77a11c6603dfbb2f4e05f1721a95767732e97b/packages/engine/src/residue/witness.ts
-- Independent verification: https://github.com/GeGGe01/chrono-pi/blob/1f77a11c6603dfbb2f4e05f1721a95767732e97b/packages/engine/src/residue/verify.ts
+1. T. M. Apostol, *Introduction to Analytic Number Theory*, Springer, 1976. Congruences and the CRT bijection.
+2. Historical origin: https://www.flashback.org/sp95742595
+3. Witness enumeration: https://github.com/GeGGe01/chrono-pi/blob/1f77a11c6603dfbb2f4e05f1721a95767732e97b/packages/engine/src/residue/witness.ts
+4. Independent verification: https://github.com/GeGGe01/chrono-pi/blob/1f77a11c6603dfbb2f4e05f1721a95767732e97b/packages/engine/src/residue/verify.ts
+
+---
+
+**Previous:** [Railway Theorem II]([en]-Railway-Theorem-II) · **Next:** [The Flashback Theorem]([en]-The-Flashback-Theorem)

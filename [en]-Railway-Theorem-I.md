@@ -129,7 +129,7 @@ Construct conflict graph $G$:
 - one vertex per periodic system,
 - an edge between two systems if they can ever be active simultaneously.
 
-The minimum number of fixed resources is
+The minimum number of fixed resources is [1]
 
 $$
 \chi(G),
@@ -179,7 +179,11 @@ Railway Theorem I gives the capacity condition. Railway Theorem II determines wh
 
 ## References and provenance
 
-- D. B. West, *Introduction to Graph Theory*, 2nd ed., Prentice Hall, 2001.
-- Historical origin: https://www.flashback.org/sp95456759
-- Prior-art discussion attached to the original: https://www.flashback.org/sp95742623
-- Operationalization of periods/residues: https://github.com/GeGGe01/chrono-pi
+1. D. B. West, *Introduction to Graph Theory*, 2nd ed., Prentice Hall, 2001. Conflict graphs and chromatic number.
+2. Historical origin: https://www.flashback.org/sp95456759
+3. Prior-art discussion attached to the original: https://www.flashback.org/sp95742623
+4. Operationalization of periods/residues: https://github.com/GeGGe01/chrono-pi
+
+---
+
+**Previous:** [Calendar Collision Theorem]([en]-Calendar-Collision-Theorem) · **Next:** [Railway Theorem II]([en]-Railway-Theorem-II)

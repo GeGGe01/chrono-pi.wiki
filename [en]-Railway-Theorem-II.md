@@ -33,7 +33,7 @@ $$
 
 for every pair $i,j\in J$.
 
-Once such a tuple exists, the generalized Chinese Remainder Theorem yields a common integer $t$ satisfying
+Once such a tuple exists, the generalized Chinese Remainder Theorem yields a common integer $t$ [1] satisfying
 
 $$
 t\equiv a_i\pmod{P_i}
@@ -127,6 +127,10 @@ Railway Theorem II is the multi-system form of the same congruence problem.
 
 ## References and provenance
 
-- T. M. Apostol, *Introduction to Analytic Number Theory*, Springer, 1976. Generalized CRT and congruence compatibility.
-- Historical origin: https://www.flashback.org/sp95735269
-- Relevant implementation: https://github.com/GeGGe01/chrono-pi/blob/1f77a11c6603dfbb2f4e05f1721a95767732e97b/packages/engine/src/residue/crt.ts
+1. T. M. Apostol, *Introduction to Analytic Number Theory*, Springer, 1976. Generalized CRT and congruence compatibility.
+2. Historical origin: https://www.flashback.org/sp95735269
+3. Relevant implementation: https://github.com/GeGGe01/chrono-pi/blob/1f77a11c6603dfbb2f4e05f1721a95767732e97b/packages/engine/src/residue/crt.ts
+
+---
+
+**Previous:** [Railway Theorem I]([en]-Railway-Theorem-I) · **Next:** [Railway Theorem III]([en]-Railway-Theorem-III)

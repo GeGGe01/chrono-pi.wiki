@@ -42,7 +42,7 @@ $$
 a\equiv b\pmod d.
 $$
 
-This is exactly the compatibility condition in the generalized Chinese Remainder Theorem.
+This is exactly the compatibility condition in the generalized Chinese Remainder Theorem. [1]
 
 Every compatible pair $(a,b)$ determines one witness class modulo $L$:
 
@@ -75,7 +75,7 @@ $$
 
 for integers $x,y$.
 
-Bézout's identity states that this is possible exactly when
+Bézout's identity states that this is possible exactly when [1]
 
 $$
 \gcd(P,Q)\mid C.
@@ -101,7 +101,7 @@ $$
 
 ## Gregorian and tabular Hijri example
 
-For the specified π-reading model, the effective day periods are
+For the specified π-reading model, the effective day periods are [2]
 
 $$
 P_G=146\,097
@@ -163,8 +163,12 @@ The Calendar Collision Theorem is therefore the two-system case of a more genera
 
 ## References and provenance
 
-- T. M. Apostol, *Introduction to Analytic Number Theory*, Springer, 1976. Background for congruences, Bézout's identity, and the Chinese Remainder Theorem.
-- E. M. Reingold & N. Dershowitz, *Calendrical Calculations: The Ultimate Edition*, Cambridge University Press, 2018.
-- Historical origins: https://www.flashback.org/sp95159861 and https://www.flashback.org/sp95160335
-- CRT implementation: https://github.com/GeGGe01/chrono-pi/blob/1f77a11c6603dfbb2f4e05f1721a95767732e97b/packages/engine/src/residue/crt.ts
-- Gear compilation: https://github.com/GeGGe01/chrono-pi/blob/1f77a11c6603dfbb2f4e05f1721a95767732e97b/packages/engine/src/residue/compile.ts
+1. T. M. Apostol, *Introduction to Analytic Number Theory*, Springer, 1976. Congruences, Bézout's identity, and CRT.
+2. E. M. Reingold & N. Dershowitz, *Calendrical Calculations: The Ultimate Edition*, Cambridge University Press, 2018.
+3. Historical origins: https://www.flashback.org/sp95159861 and https://www.flashback.org/sp95160335
+4. CRT implementation: https://github.com/GeGGe01/chrono-pi/blob/1f77a11c6603dfbb2f4e05f1721a95767732e97b/packages/engine/src/residue/crt.ts
+5. Gear compilation: https://github.com/GeGGe01/chrono-pi/blob/1f77a11c6603dfbb2f4e05f1721a95767732e97b/packages/engine/src/residue/compile.ts
+
+---
+
+**Previous:** [Perfect π-days]([en]-Perfect-π-days) · **Next:** [Railway Theorem I]([en]-Railway-Theorem-I)

@@ -35,14 +35,7 @@ $$
 Across every $P$ consecutive steps, the $XP$ choices are distributed as evenly as possible modulo $K$. Thus
 
 $$
-K_{\min}
-=
-\max\left(
-X,
-\left\lceil
-\frac{XP}{\min(R,P)}
-\right\rceil
-\right).
+K_{\min}=\max\{X,\lceil XP/\min(R,P)\rceil\}.
 $$
 
 The construction also works for rolling $P$-windows.
@@ -63,7 +56,7 @@ $$
 
 there is no long-run slack. After a finite transient, a full-rate loop reduces to an exact $X$-cover of the integers by residue classes.
 
-This special case is closely related to exact covering systems and Pinwheel Covering.
+This special case is closely related to exact covering systems and Pinwheel Covering. [3][4]
 
 ## Exogenous and endogenous state
 
@@ -96,7 +89,9 @@ If
 1. the environment's future-relevant state has a finite representation, and
 2. the endogenous future-relevant memory is finite,
 
-then the system is self-sustaining at rate $X$ if and only if the full-rate graph contains a directed cycle reachable from the initial state using only full-rate transitions.
+then the system is self-sustaining at rate $X$ if and only if the full-rate graph contains a directed cycle reachable from the initial state using only full-rate transitions. [1]
+
+![The Flashback Theorem — a reachable full-rate cycle in future-relevant state space](https://raw.githubusercontent.com/GeGGe01/chrono-pi/wiki-canonical/wiki/assets/flashback-cycle.svg)
 
 ### Proof
 
@@ -178,7 +173,7 @@ $$
 
 states.
 
-Infinity has disappeared as a logical obstacle, while state explosion remains as an algorithmic one.
+Infinity has disappeared as a logical obstacle, while state explosion remains as an algorithmic one. Once the graph is explicit, cyclic strongly connected components can be found by standard graph algorithms. [2]
 
 The hardness did not disappear. It moved.
 
@@ -196,13 +191,17 @@ This is not the full dynamic theorem because calendar witnesses are not consumed
 
 ## Prior art and references
 
-- C. Baier & J.-P. Katoen, *Principles of Model Checking*, MIT Press, 2008.
-- R. Tarjan, “Depth-First Search and Linear Graph Algorithms”, *SIAM Journal on Computing* 1(2), 1972, 146–160. DOI: 10.1137/0201010.
-- M. A. Berger, A. Felzenbaum & A. S. Fraenkel, “Lattice parallelotopes and disjoint covering systems”, *Discrete Mathematics* 65(1), 1987, 23–46.
-- A. Kawamura & Y. Kobayashi, “A Computer-Assisted Proof of the Optimal Density Bound for Pinwheel Covering”, ESA 2026, LIPIcs 388, Article 83. DOI: 10.4230/LIPIcs.ESA.2026.83.
-- Y. Kobayashi, B. Lin & J. Swernofsky, “Hardness and fixed parameter tractability for pinwheel scheduling problems”, *Theoretical Computer Science* 1077 (2026), 115998.
-- Historical originals: https://www.flashback.org/sp95761587 , https://www.flashback.org/sp95761781 , https://www.flashback.org/sp95794353
+1. C. Baier & J.-P. Katoen, *Principles of Model Checking*, MIT Press, 2008. Finite-state transition systems, reachability, and liveness.
+2. R. Tarjan, “Depth-First Search and Linear Graph Algorithms”, *SIAM Journal on Computing* 1(2), 1972, 146–160. DOI: 10.1137/0201010.
+3. M. A. Berger, A. Felzenbaum & A. S. Fraenkel, “Lattice parallelotopes and disjoint covering systems”, *Discrete Mathematics* 65(1), 1987, 23–46.
+4. A. Kawamura & Y. Kobayashi, “A Computer-Assisted Proof of the Optimal Density Bound for Pinwheel Covering”, ESA 2026, LIPIcs 388, Article 83. DOI: 10.4230/LIPIcs.ESA.2026.83.
+5. Y. Kobayashi, B. Lin & J. Swernofsky, “Hardness and fixed parameter tractability for pinwheel scheduling problems”, *Theoretical Computer Science* 1077 (2026), 115998.
+6. Historical originals: https://www.flashback.org/sp95761587 , https://www.flashback.org/sp95761781 , https://www.flashback.org/sp95794353
 
 ### Scope
 
 The abstract finite-state cycle reduction is a standard fact about finite directed graphs and finite-state systems. The contribution claimed here is the modeling layer: connecting periodic search, reuse, future-relevant state, and chrono-pi's implementation.
+
+---
+
+**Previous:** [Railway Theorem III]([en]-Railway-Theorem-III) · **Back:** [[en] Home]([en]-Home)
