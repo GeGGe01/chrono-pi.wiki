@@ -127,3 +127,11 @@ Railway Theorem II determines which selected systems can have a common witness.
 Railway Theorem III counts those witness classes.
 
 Railway Theorem I can then take the maximum over simultaneities that actually exist.
+
+
+## References and provenance
+
+- T. M. Apostol, *Introduction to Analytic Number Theory*, Springer, 1976. Congruences and the CRT bijection.
+- Historical origin: https://www.flashback.org/sp95742595
+- Witness enumeration: https://github.com/GeGGe01/chrono-pi/blob/1f77a11c6603dfbb2f4e05f1721a95767732e97b/packages/engine/src/residue/witness.ts
+- Independent verification: https://github.com/GeGGe01/chrono-pi/blob/1f77a11c6603dfbb2f4e05f1721a95767732e97b/packages/engine/src/residue/verify.ts

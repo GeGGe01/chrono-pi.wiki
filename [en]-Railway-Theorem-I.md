@@ -1,240 +1,185 @@
 # Railway Theorem I — capacity and peak lockout
 
-Railway Theorem I addresses the simplest question in a periodic resource system:
+Railway Theorem I addresses the static capacity question:
 
-**How large can simultaneous load become, and how much capacity is required to keep enough resources free at every instant?**
-
-This is a static capacity problem. The exact structure of simultaneity is developed in Railway Theorems II and III.
+**How large can simultaneous periodic load become, and how much capacity is required to keep at least $X$ resources free at every instant?**
 
 ## Periodic active sets
 
-Let system (i) have period (P_i).
+Let system $i$ have period $P_i$ and active or blocking residue set
 
-During some residues modulo (P_i), the system is active or blocking. Let
+$$
+B_i\subseteq\mathbb Z/P_i.
+$$
 
-[
-B_i \subseteq \mathbb Z/P_i
-]
+Set
 
-be that set and define
-
-[
+$$
 d_i=|B_i|.
-]
+$$
 
-Let
+Define
 
-[
+$$
 \chi_i(t)=
 \begin{cases}
-1, & t \bmod P_i \in B_i,\\
+1, & t\bmod P_i\in B_i,\\
 0, & \text{otherwise.}
 \end{cases}
-]
+$$
 
 The simultaneous load is
 
-[
-O(t)=\sum_i \chi_i(t).
-]
+$$
+O(t)=\sum_i\chi_i(t).
+$$
 
-The whole system repeats after the supercycle
+The entire system repeats after the supercycle
 
-[
+$$
 L=\mathrm{lcm}(P_1,\ldots,P_n).
-]
+$$
 
-One (L)-window therefore contains the entire periodic future.
+One $L$-window therefore contains the complete periodic future.
 
 ## Peak lockout
 
 Define
 
-[
+$$
 M=\max_t O(t).
-]
+$$
 
-(M) is the maximum simultaneous load, or under the lockout interpretation, the maximum number of blocked objects at once.
+If there are $K$ objects in total and at least $X$ must remain free at every time, then
 
-If there are (K) objects in total and at least (X) must remain free at every time, then
-
-[
+$$
 K-O(t)\ge X
-]
+$$
 
-for every (t). Equivalently,
+for every $t$.
 
-[
+Equivalently,
+
+$$
 M\le K-X,
-]
+$$
 
 or
 
-[
+$$
 K\ge X+M.
-]
+$$
 
-This is the exact static capacity condition once (M) is known.
+Once $M$ is known, this is the exact static capacity condition.
 
-## The density lower bound
+## Density lower bound
 
-System (i) is active for the fraction
+System $i$ is active for the fraction
 
-[
+$$
 \frac{d_i}{P_i}
-]
+$$
 
-of time. Hence the mean simultaneous load is
+of time. Hence mean simultaneous load is
 
-[
-\rho=\sum_i \frac{d_i}{P_i}.
-]
+$$
+\rho=\sum_i\frac{d_i}{P_i}.
+$$
 
-Since (M) is an integer and cannot lie below the mean,
+Since the maximum cannot lie below the mean and $M$ is integral,
 
-[
+$$
 M\ge\lceil\rho\rceil.
-]
+$$
 
-Therefore the cheap necessary capacity condition is
+Therefore
 
-[
-K\ge X+\lceil\rho\rceil.
-]
+$$
+K\ge X+\lceil\rho\rceil
+$$
 
-This is a lower bound, not a complete solution. Density measures total activity but does not describe how periodic structures can lock together.
+is a cheap necessary prefilter.
+
+Density is a lower bound. It does not describe how residue sets can actually coincide.
 
 ## Phases as decisions
 
-If the systems have free phases (
-arphi), define
+If the systems have free phases $\varphi$, define
 
-[
+$$
 M^*=\min_{\varphi}\max_t O_{\varphi}(t).
-]
+$$
 
-A capacity (K-X) is sufficient exactly when
+Capacity $K-X$ is sufficient exactly when
 
-[
+$$
 M^*\le K-X.
-]
+$$
 
-This separates a fixed schedule from an optimization problem. In the first case, the peak is measured. In the second, phases are chosen to minimize it.
+This separates measuring a fixed schedule from optimizing phases.
 
 ## Flexible capacity and fixed resources are different problems
 
-If each arrival may use any currently free resource, the relevant quantity is simply
+If each arrival may use any free resource, peak lockout $M$ is the relevant quantity.
 
-[
-M=\max_t O(t).
-]
+If every periodic system must instead return to the same fixed resource on every recurrence, the problem becomes graph coloring.
 
-If each periodic system must instead return to the same fixed resource on every recurrence, the problem becomes graph coloring.
-
-Construct the conflict graph (G):
+Construct conflict graph $G$:
 
 - one vertex per periodic system,
 - an edge between two systems if they can ever be active simultaneously.
 
-The minimum number of fixed resources is then
+The minimum number of fixed resources is
 
-[
+$$
 \chi(G),
-]
+$$
 
-the chromatic number of the graph.
+the chromatic number.
 
-These two quantities need not coincide.
+These quantities need not coincide.
 
-## A small counterexample
+## Triangle example
 
-Consider three systems of period (6):
+Consider three systems of period $6$:
 
-[
+$$
 A=\{0,1,2,3\},
-]
+$$
 
-[
+$$
 B=\{2,3,4,5\},
-]
+$$
 
-[
+$$
 C=\{4,5,0,1\}.
-]
+$$
 
-Every pair overlaps, so the conflict graph is a triangle and requires three colors:
+Every pair overlaps, so the conflict graph is a triangle:
 
-[
+$$
 \chi(G)=3.
-]
+$$
 
-Yet exactly two systems are active at every residue modulo (6). Hence
+Yet exactly two systems are active at every residue modulo $6$:
 
-[
+$$
 M=2.
-]
+$$
 
-Therefore
-
-[
-M=2
-\qquad\text{while}\qquad
-\chi(G)=3.
-]
-
-This is why the phrase "how many resources are needed?" must be specified carefully. Flexible capacity and fixed reuse constraints are different problems.
+Flexible capacity can therefore require two resources while fixed resource identities require three.
 
 ## Why density is not enough
 
-Density can be a useful lower bound, but it does not see residue geometry.
-
-Two instances can have the same (
-ho) and very different peak lockout because their periods and active residues interact differently.
+Two instances can have the same $\rho$ and different $M$ because periods and active residues align differently.
 
 This is where gcd and CRT structure become necessary.
 
-Railway Theorem I relates peak lockout to capacity.
+Railway Theorem I gives the capacity condition. Railway Theorem II determines which systems can actually be simultaneous. Railway Theorem III describes and counts their witness classes.
 
-Railway Theorem II characterizes exactly when a selected family of periodic systems can be simultaneously active.
+## References and provenance
 
-Railway Theorem III identifies coherent residue tuples with actual witness classes modulo the supercycle.
-
-That gives (M) a precise role: it is the maximum over simultaneities that can actually exist.
-
-## Summary
-
-For periodic active sets,
-
-[
-O(t)=\sum_i \chi_i(t),
-]
-
-[
-M=\max_t O(t),
-]
-
-[
-\rho=\sum_i \frac{d_i}{P_i},
-]
-
-and
-
-[
-M\ge\lceil\rho\rceil.
-]
-
-If there are (K) objects and at least (X) must remain free,
-
-[
-K\ge X+M.
-]
-
-The density form
-
-[
-K\ge X+\lceil\rho\rceil
-]
-
-is a cheap necessary prefilter.
-
-The exact peak requires information about which periodic residue sets can actually coincide. That is the next step in the Railway Theorems.
+- D. B. West, *Introduction to Graph Theory*, 2nd ed., Prentice Hall, 2001.
+- Historical origin: https://www.flashback.org/sp95456759
+- Prior-art discussion attached to the original: https://www.flashback.org/sp95742623
+- Operationalization of periods/residues: https://github.com/GeGGe01/chrono-pi

@@ -1,39 +1,65 @@
 # Chrono-pi — the mathematics
 
-This is the canonical, revised version of the text series behind chrono-pi.
+This is the canonical, revised exposition of the mathematics behind chrono-pi.
 
-The Flashback posts are historical originals. They show how the ideas developed, including older formulations, corrections, and forum-specific tone. The material here is the reference version for mathematics, implementation, translation, and further review.
+The Flashback posts are historical originals. They establish provenance and show how the ideas developed, including earlier formulations and corrections. The wiki is the **Source of Truth** for the current mathematical model. Corrected results are stated directly, established prior art is identified explicitly, and implementation is used as evidence of operationalization.
 
-## Chapter I — Perfect π-days and calendar collisions
+## Introduction — perfect π-days
 
-1. **The ultimate π-day** — definitions, reading conventions, and why one absolute day can have different calendar representations.
-2. **The Calendar Collision Theorem** — periods, active residue sets, gcd compatibility, Bézout's identity, and the generalized Chinese Remainder Theorem.
-3. **Multiple calendars** — coherent residue tuples, supercycles, and triple-π collisions.
+**Perfect π-days** defines the base problem: an absolute day is read through a specified calendar and a specified date-reading rule. A hit occurs when the resulting digit sequence matches the chosen prefix of π.
 
-## Chapter II — The Railway Theorems
+JDN is the common object. Calendar dates are different readings of the same absolute day.
+
+## Theorem 1 — the Calendar Collision Theorem
+
+The **Calendar Collision Theorem** characterizes when two or more periodic calendar readings can hit simultaneously.
+
+Its core objects are periods, active residue sets, gcd compatibility, Bézout's identity, the generalized Chinese Remainder Theorem, and witness classes modulo the supercycle.
+
+Multiple calendars belong on the same page. They are the same theorem in higher dimension, not separate theorems.
+
+## Theorems 2–4 — Railway Theorems I–III
+
+The Railway material genuinely consists of three different theorems.
 
 1. **Railway Theorem I — capacity and peak lockout**
 2. **Railway Theorem II — simultaneity**
 3. **Railway Theorem III — the witness space**
 
-Chapter II moves from individual calendar collisions to general periodic systems. Density gives cheap lower bounds, gcd and CRT describe actual simultaneity, and the witness space replaces an astronomical time axis with a finite compatibility problem.
+## Theorem 5 — The Flashback Theorem
 
-## Chapter III — The Flashback Theorem
+The original Swedish name is **Tibiasatsen**.
 
-1. **From reuse to state**
-2. **The finiteness reduction**
-3. **What counts as the same state?**
-4. **Operationalization and Reckoning**
+The theorem addresses what the static calendar core does not: endogenous memory.
 
-The Swedish name is **Tibiasatsen**. The English name is **The Flashback Theorem**.
+If all information that can still affect the future has a finite state representation, the existence of an infinite full-rate run reduces to the existence of a reachable full-rate cycle in a finite directed graph.
 
-Its core rule is that a system may reuse a previously solved future only when it has returned to the same future-relevant state under the same semantics.
+The canonical page therefore combines reuse budgets, exogenous and endogenous state, the full-rate graph, the finiteness reduction, future equivalence, false flashbacks, semantic versioning, and operationalization in chrono-pi.
 
-## Principles of this wiki
+## Reading order
 
-- Corrected results are written directly in their final form.
-- Self-corrections are not preserved as narrative structure.
-- Established prior art is cited where relevant.
+1. [Perfect π-days]([en]-Perfect-π-days)
+2. [Calendar Collision Theorem]([en]-Calendar-Collision-Theorem)
+3. [Railway Theorem I]([en]-Railway-Theorem-I)
+4. [Railway Theorem II]([en]-Railway-Theorem-II)
+5. [Railway Theorem III]([en]-Railway-Theorem-III)
+6. [The Flashback Theorem]([en]-The-Flashback-Theorem)
+
+## Editorial principles
+
+- The wiki is SoT; Flashback is historical provenance.
+- Corrected results are stated directly.
+- Self-corrections are not retained as narrative structure.
+- Each theorem distinguishes its own definitions/results from established prior art.
 - Calendar conventions and model choices are explicit.
-- Examples may remain lively, but the canonical text should be neutral enough to quote outside Flashback.
-- Source-code references are evidence of operationalization, not substitutes for the mathematical exposition.
+- Examples may remain lively, but the canonical text should be citable outside the forum context.
+- Source-code references are evidence of operationalization, not substitutes for mathematics.
+- A new rule version means new semantics; old results are not automatically reusable.
+
+## References and provenance
+
+- N. Dershowitz & E. M. Reingold, *Calendrical Calculations*, Cambridge University Press.
+- C. Baier & J.-P. Katoen, *Principles of Model Checking*, MIT Press, 2008.
+- R. Tarjan, “Depth-First Search and Linear Graph Algorithms”, *SIAM Journal on Computing* 1(2), 1972, 146–160.
+- Historical Flashback posts are linked from the corresponding theorem pages.
+- Implementation: https://github.com/GeGGe01/chrono-pi

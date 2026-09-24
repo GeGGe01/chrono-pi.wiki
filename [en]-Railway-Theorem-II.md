@@ -123,3 +123,10 @@ $$
 That is exactly the Calendar Collision Theorem.
 
 Railway Theorem II is the multi-system form of the same congruence problem.
+
+
+## References and provenance
+
+- T. M. Apostol, *Introduction to Analytic Number Theory*, Springer, 1976. Generalized CRT and congruence compatibility.
+- Historical origin: https://www.flashback.org/sp95735269
+- Relevant implementation: https://github.com/GeGGe01/chrono-pi/blob/1f77a11c6603dfbb2f4e05f1721a95767732e97b/packages/engine/src/residue/crt.ts

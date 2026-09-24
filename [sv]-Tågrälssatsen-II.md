@@ -132,4 +132,9 @@ Nästa fråga är hur många olika vittnesklasser som finns i en supercykel.
 
 Det är Tågrälssatsen III.
 
-Historiskt original: https://www.flashback.org/sp95742595
+
+## Referenser och proveniens
+
+- T. M. Apostol, *Introduction to Analytic Number Theory*, Springer, 1976. Generaliserad CRT och kongruenskompatibilitet.
+- Historiskt original: https://www.flashback.org/sp95735269
+- Relevant implementation: https://github.com/GeGGe01/chrono-pi/blob/1f77a11c6603dfbb2f4e05f1721a95767732e97b/packages/engine/src/residue/crt.ts

@@ -1,62 +1,65 @@
-# Perfekta π-dagar
+# Perfekta π-dagar — introduktion
 
-En perfekt π-dag är inte en egenskap som ett datum har av naturen. Den uppstår först när vi har bestämt hur ett dygn ska läsas.
+Chrono-pi börjar med ett enkelt men lätt missförstått objekt: **ett absolut dygn som, under en i förväg fastställd kalenderläsning, ger en sifferföljd som matchar π**.
 
-Samma dygn kan exempelvis heta olika saker i den gregorianska, julianska och islamiska kalendern. Skriver man sedan år, månad och dag i en bestämd ordning får man en sifferföljd. Ibland råkar den följden börja som decimalutvecklingen av π:
+Det är inte ett påstående om att ett datum “är” π. Det är ett påstående om en specificerad representation.
 
-$$
-\pi = 3.141592653589793\ldots
-$$
+## Absolut dygn och kalenderläsning
 
-Det är hela utgångspunkten för chrono-pi: inte att π gömmer sig i kalendern, utan att undersöka exakt när en i förväg fastställd kalenderläsning råkar producera dess siffror.
+Låt $j$ vara ett dygn på Julian Day Number-axeln, JDN.
 
-## Definition
-
-Låt $j$ vara ett dygn på den linjära Julian Day Number-axeln (JDN). En kalenderläsare $C$ ger datumfält för dygnet:
+En kalenderläsare $C$ ger datumfält:
 
 $$
-C(j) = (\text{år}, \text{månad}, \text{dag}).
+C(j)=(\text{år},\text{månad},\text{dag}).
 $$
 
-En läsregel $R$ anger vilka fält som används, i vilken ordning och med vilken bredd. Exempelvis kan en regel läsa `yy-m-dd`, medan en annan läser `mm-dd-yy`.
+En läsregel $R$ anger vilka fält som används, i vilken ordning och med vilken bredd.
 
-Ett dygn är en π-träff enligt $(C,R)$ när den sifferföljd som regeln producerar överensstämmer med den valda π-instansen till den angivna längden.
+Ett dygn är en π-träff enligt $(C,R)$ när den resulterande sifferföljden överensstämmer med den valda prefixföljden av π.
 
-En perfekt π-dag är alltså alltid relativ till:
+## Definition — perfekt π-dag
 
-- kalendern,
-- datumordningen och fältbredderna,
-- den tillåtna konverteringen från JDN,
-- och hur många π-siffror som krävs.
+En **perfekt π-dag** är ett absolut dygn $j$ som är en π-träff enligt en uttryckligen angiven kombination av:
 
-Detta är inte en svaghet i definitionen. Det är själva poängen. Om reglerna inte skrivs ut före sökningen kan man alltid ändra dem efteråt tills ett önskat datum passar. Då har man inte hittat något; man har bara formatterat fram det.
+- kalender,
+- datumordning,
+- fältbredder,
+- tillåten kalenderkonvertering,
+- antal π-siffror som ska matchas.
 
-## JDN är axeln, kalendrarna är läsningarna
+Reglerna ska vara deklarerade före sökningen. Annars kan man formattera fram det resultat man vill ha.
 
-JDN är det gemensamma dygnet. Kalendern är namnet som ges åt dygnet.
+## JDN är sanningsaxeln
 
-Det innebär att en juliansk träff och en gregoriansk träff kan avse exakt samma JDN, trots att år, månad och dag skiljer sig. Därför är det missvisande att säga att ett datum “konverteras från gregorianskt”. Det korrekta är att samma dygn läses genom två olika kalenderfunktioner.
+Samma JDN kan ha olika datumetiketter i olika kalendrar.
 
-Den gregorianska kalendern är ofta den mest begripliga visningsankaren för en svensk läsare, men den är inte den matematiska sanningen. JDN är den linjära sanningen; kalendrarna är olika koordinatsystem ovanpå den.
+Det innebär att två kalenderträffar kan vara olika som text men identiska som absolut dygn. Chrono-pi behandlar därför kalendern som en läsning ovanpå JDN, inte som själva tidsaxeln.
 
-## Vad som faktiskt undersöks
+## Från datum till periodicitet
 
-För varje tillåten kombination av kalender och läsregel letar chrono-pi efter dygn som ger rätt sifferföljd. Systemet behandlar inte framtiden som en rad datum som måste läsas ett i taget. När kalenderläsningen är periodisk kan dess träffar beskrivas som rester modulo en period.
+När en kalenderläsning är periodisk behöver framtiden inte skannas dygn för dygn.
 
-Det gör den öppna frågan ändlig på rätt nivå:
+För en given kalender och läsregel kan träffarna beskrivas som aktiva restklasser modulo en period:
 
-> Vilka restklasser innehåller π-träffar?
+$$
+A\subseteq\mathbb Z/P.
+$$
 
-Därifrån kan konkreta datum räknas fram. När flera kalendrar jämförs blir det ett problem om vilka restklasser som kan sammanfalla — ämnet för Kalenderkrockssatsen i nästa sida.
+Den egentliga frågan blir då:
 
-## Vad detta inte påstår
+> Vilka restklasser innehåller träffar, och när kan flera sådana restklasser motsvara samma absoluta dygn?
 
-En π-träff visar inte att ett visst datum är kosmiskt utvalt. Den visar att en tydligt deklarerad numerisk läsning av en kalender ger en bestämd följd siffror.
+Den andra frågan är Kalenderkrockssatsen.
 
-Det är tillräckligt intressant. Dels därför att reglerna kan verifieras oberoende, dels därför att samma regelverk kan studeras matematiskt: med periodicitet, kongruenser, kinesiska restsatsen och separata vittneskontroller.
+## En träff är inte en rangordning
 
-## Proveniens
+Singel-, dubbel- och trippelträffar är egenskaper hos ett absolut dygn under ett givet regelverk.
 
-Den första publika formuleringen av idén finns i Flashback-inlägget [Den ultimata π-dagen — Introduktion](https://www.flashback.org/sp95150062). Denna sida är den aktuella, korrigerade definitionen; äldre beräkningar återges inte automatiskt som del av den.
+De är inte värdeomdömen. Ett dygn får fler samtidiga läsningar, inte högre matematisk status.
 
-Implementation och läsregler ska alltid läsas mot den commit som sidan hänvisar till. Den här versionen utgår från [chrono-pi commit `1f77a11c6603dfbb2f4e05f1721a95767732e97b`](https://github.com/GeGGe01/chrono-pi/tree/1f77a11c6603dfbb2f4e05f1721a95767732e97b).
+## Referenser och proveniens
+
+- E. M. Reingold & N. Dershowitz, *Calendrical Calculations: The Ultimate Edition*, Cambridge University Press, 2018.
+- Historiskt original: https://www.flashback.org/sp95150062
+- Implementation och läsregler: https://github.com/GeGGe01/chrono-pi

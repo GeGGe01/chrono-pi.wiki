@@ -1,39 +1,86 @@
 # Chrono-pi — matematiken
 
-Detta är den kanoniska, renskrivna versionen av textserien bakom chrono-pi.
+Detta är den kanoniska, renskrivna versionen av matematiken bakom chrono-pi.
 
-Flashback-inläggen är historiska original. De visar hur idéerna utvecklades, inklusive äldre formuleringar, självkorrigeringar och forumton. Materialet här är den version som ska användas som referens för matematik, implementation, översättning och vidare granskning.
+Flashback-inläggen är historiska original. De sätter ett golv: de visar hur idéerna växte fram, inklusive äldre formuleringar, självkorrigeringar och forumton. Wikin är däremot **Source of Truth** för den nuvarande matematiska modellen. Här skrivs korrigerade resultat direkt i slutlig form, etablerad prior art anges öppet och implementationen används som operationaliseringsbevis.
 
-## Kapitel I — Perfekta π-dagar och kalenderkrockar
+## Introduktion — perfekta π-dagar
 
-1. **Den ultimata π-dagen** — definitioner, läsregler och varför samma absoluta dygn kan få olika kalenderrepresentationer.
-2. **Kalenderkrockssatsen** — perioder, aktiva restmängder, gcd-kompatibilitet, Bézouts identitet och generaliserade CRT.
-3. **Flera kalendrar** — koherenta resttupeler, supercykler och trippel-π.
+**Perfekta π-dagar** definierar problemet: ett absolut dygn läses genom en specificerad kalender och en specificerad datumregel. En träff uppstår när den resulterande sifferföljden matchar den valda prefixföljden av π.
 
-## Kapitel II — Tågrälssatsen
+Det gemensamma objektet är JDN. Kalenderdatum är olika läsningar av samma absoluta dygn.
+
+## Sats 1 — Kalenderkrockssatsen
+
+**Kalenderkrockssatsen** beskriver när två eller flera periodiska kalenderläsningar kan träffa samtidigt.
+
+Kärnan är:
+
+- perioder,
+- aktiva restmängder,
+- gcd-kompatibilitet,
+- Bézouts identitet,
+- generaliserade kinesiska restsatsen,
+- vittnesklasser modulo supercykeln.
+
+Flera kalendrar behandlas på samma sida. Det är samma sats med fler koordinater, inte en separat sats.
+
+## Satser 2–4 — Tågrälssatsen I–III
+
+Tågrälssatsen är den del som faktiskt består av tre olika satser.
 
 1. **Tågrälssatsen I — kapacitet och peak lockout**
+   Relationen mellan samtidig belastning, densitetsgolv och nödvändig kapacitet.
+
 2. **Tågrälssatsen II — simultanitet**
+   Exakt när en vald mängd periodiska system kan vara aktiva samtidigt.
+
 3. **Tågrälssatsen III — vittnesrummet**
+   Bijectionen mellan koherenta resttupeler och faktiska vittnesklasser modulo supercykeln.
 
-Kapitel II flyttar fokus från enskilda kalenderkrockar till generella periodiska system. Densitet ger billiga golv, gcd och CRT beskriver faktisk samtidighet, och vittnesrummet ersätter en astronomisk tidsaxel med ett ändligt kompatibilitetsproblem.
+## Sats 5 — The Flashback Theorem
 
-## Kapitel III — The Flashback Theorem
+Det svenska ursprungsnamnet är **Tibiasatsen**. Det engelska namnet är **The Flashback Theorem**.
 
-1. **Från återanvändning till tillstånd**
-2. **Ändlighetsreduktionen**
-3. **Vad betyder samma tillstånd?**
-4. **Operationalisering och Reckoning**
+Satsen behandlar det som saknas i den rena kalenderkärnan: endogent minne.
 
-Det svenska namnet är **Tibiasatsen**. Det engelska namnet är **The Flashback Theorem**.
+Om all information som fortfarande kan påverka framtiden kan representeras i ett ändligt tillstånd, reduceras frågan om en oändlig fulltaktskörning till frågan om en nåbar fulltaktscykel i en ändlig riktad graf.
 
-Kärnan är att ett system bara får återanvända en tidigare löst framtid när det har återvänt till samma framtidsrelevanta tillstånd under samma regler.
+Den kanoniska sidan samlar därför:
 
-## Principer för denna wiki
+- återanvändning och försöksbudget,
+- exogent och endogent tillstånd,
+- fulltaktsgrafen,
+- ändlighetsreduktionen,
+- framtidsekvivalens,
+- falska flashbacks,
+- semantisk versionering,
+- operationaliseringen i chrono-pi.
 
-- Korrigerade resultat skrivs direkt i sin slutliga form.
+## Läsordning
+
+1. [Perfekta π-dagar]([sv]-Perfekta-π-dagar)
+2. [Kalenderkrockssatsen]([sv]-Kalenderkrockssatsen)
+3. [Tågrälssatsen I]([sv]-Tågrälssatsen-I)
+4. [Tågrälssatsen II]([sv]-Tågrälssatsen-II)
+5. [Tågrälssatsen III]([sv]-Tågrälssatsen-III)
+6. [The Flashback Theorem]([sv]-The-Flashback-Theorem)
+
+## Redaktionsprinciper
+
+- Wikin är SoT; Flashback är historisk proveniens.
+- Korrigerade resultat skrivs direkt i slutlig form.
 - Självkorrigeringar behålls inte som dramaturgi.
-- Etablerad prior art anges där den behövs.
+- Varje sats skiljer egna definitioner/resultat från etablerad prior art.
 - Kalenderkonventioner och modellval görs explicita.
-- Exempel får vara levande, men den kanoniska texten ska vara neutral nog att kunna citeras utanför Flashback.
-- Kodreferenser används som operationaliseringsbevis, inte som ersättning för den matematiska framställningen.
+- Exempel får vara levande, men texten ska kunna citeras utanför forumkontext.
+- Kodreferenser används som operationaliseringsbevis, inte som ersättning för matematiken.
+- En ny regelversion innebär ny semantik; tidigare resultat återanvänds inte automatiskt under ändrade regler.
+
+## Referenser och proveniens
+
+- N. Dershowitz & E. M. Reingold, *Calendrical Calculations*, Cambridge University Press. Standardreferens för algoritmiska kalenderrepresentationer.
+- C. Baier & J.-P. Katoen, *Principles of Model Checking*, MIT Press, 2008. Ändliga transition systems och liveness.
+- R. Tarjan, “Depth-First Search and Linear Graph Algorithms”, *SIAM Journal on Computing* 1(2), 1972, 146–160.
+- Historiska Flashback-inlägg länkas från respektive satsida.
+- Implementation: https://github.com/GeGGe01/chrono-pi

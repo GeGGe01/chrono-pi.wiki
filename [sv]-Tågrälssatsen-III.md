@@ -189,4 +189,10 @@ $$
 \text{peak lockout}.
 $$
 
-Historiskt original: https://www.flashback.org/sp95742595
+
+## Referenser och proveniens
+
+- T. M. Apostol, *Introduction to Analytic Number Theory*, Springer, 1976. Kongruenser och CRT-bijectionen.
+- Historiskt original: https://www.flashback.org/sp95742595
+- Vittnesenumerering: https://github.com/GeGGe01/chrono-pi/blob/1f77a11c6603dfbb2f4e05f1721a95767732e97b/packages/engine/src/residue/witness.ts
+- Oberoende verifiering: https://github.com/GeGGe01/chrono-pi/blob/1f77a11c6603dfbb2f4e05f1721a95767732e97b/packages/engine/src/residue/verify.ts

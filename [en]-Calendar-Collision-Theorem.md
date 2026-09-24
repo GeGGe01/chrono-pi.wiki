@@ -159,3 +159,12 @@ for every pair $i,j$.
 This is the form developed further in Railway Theorem II.
 
 The Calendar Collision Theorem is therefore the two-system case of a more general simultaneity problem.
+
+
+## References and provenance
+
+- T. M. Apostol, *Introduction to Analytic Number Theory*, Springer, 1976. Background for congruences, Bézout's identity, and the Chinese Remainder Theorem.
+- E. M. Reingold & N. Dershowitz, *Calendrical Calculations: The Ultimate Edition*, Cambridge University Press, 2018.
+- Historical origins: https://www.flashback.org/sp95159861 and https://www.flashback.org/sp95160335
+- CRT implementation: https://github.com/GeGGe01/chrono-pi/blob/1f77a11c6603dfbb2f4e05f1721a95767732e97b/packages/engine/src/residue/crt.ts
+- Gear compilation: https://github.com/GeGGe01/chrono-pi/blob/1f77a11c6603dfbb2f4e05f1721a95767732e97b/packages/engine/src/residue/compile.ts

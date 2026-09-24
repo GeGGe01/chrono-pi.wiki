@@ -186,4 +186,11 @@ Generaliserad CRT konstruerar själva vittnesklassen.
 
 Och när vittnesklassen väl är känd behöver tiden inte skannas dag för dag.
 
-Historiskt original: https://www.flashback.org/sp95159861
+
+## Referenser och proveniens
+
+- T. M. Apostol, *Introduction to Analytic Number Theory*, Springer, 1976. Bakgrund för kongruenser, Bézouts identitet och kinesiska restsatsen.
+- E. M. Reingold & N. Dershowitz, *Calendrical Calculations: The Ultimate Edition*, Cambridge University Press, 2018.
+- Historiska original: https://www.flashback.org/sp95159861 och https://www.flashback.org/sp95160335
+- CRT-implementation: https://github.com/GeGGe01/chrono-pi/blob/1f77a11c6603dfbb2f4e05f1721a95767732e97b/packages/engine/src/residue/crt.ts
+- Gear-kompilering: https://github.com/GeGGe01/chrono-pi/blob/1f77a11c6603dfbb2f4e05f1721a95767732e97b/packages/engine/src/residue/compile.ts
