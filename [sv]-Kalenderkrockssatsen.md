@@ -37,7 +37,7 @@ $$
 och
 
 $$
-L=\operatorname{lcm}(P,Q).
+L=\mathrm{lcm}(P,Q).
 $$
 
 ## Satsen
@@ -66,7 +66,7 @@ I det allmänna fallet är
 
 $$
 N=
-\#\{(a,b)\in S\times T:\ a\equiv b\pmod d\}.
+|\{(a,b)\in S\times T:\ a\equiv b\pmod d\}|.
 $$
 
 ## Bézouts identitet
