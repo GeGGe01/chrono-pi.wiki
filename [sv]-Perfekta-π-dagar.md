@@ -57,6 +57,6 @@ Det är tillräckligt intressant. Dels därför att reglerna kan verifieras ober
 
 ## Proveniens
 
-Den första publika formuleringen av idén finns i Flashback-inlägget [[Den ultimata π-dagen — Introduktion](https://www.flashback.org/sp95150062)](https://www.flashback.org/sp95150062). Denna sida är den aktuella, korrigerade definitionen; äldre beräkningar återges inte automatiskt som del av den.
+Den första publika formuleringen av idén finns i Flashback-inlägget [Den ultimata π-dagen — Introduktion](https://www.flashback.org/sp95150062). Denna sida är den aktuella, korrigerade definitionen; äldre beräkningar återges inte automatiskt som del av den.
 
-Implementation och läsregler ska alltid läsas mot den commit som sidan hänvisar till. Den här versionen utgår från [[chrono-pi commit ](https://github.com/GeGGe01/chrono-pi/tree/1f77a11c6603dfbb2f4e05f1721a95767732e97b)`[1f77a11c6603dfbb2f4e05f1721a95767732e97b](https://github.com/GeGGe01/chrono-pi/tree/1f77a11c6603dfbb2f4e05f1721a95767732e97b)`](https://github.com/GeGGe01/chrono-pi/tree/1f77a11c6603dfbb2f4e05f1721a95767732e97b).
+Implementation och läsregler ska alltid läsas mot den commit som sidan hänvisar till. Den här versionen utgår från [chrono-pi commit `1f77a11c6603dfbb2f4e05f1721a95767732e97b`](https://github.com/GeGGe01/chrono-pi/tree/1f77a11c6603dfbb2f4e05f1721a95767732e97b).
