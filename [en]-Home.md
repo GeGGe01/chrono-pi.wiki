@@ -2,13 +2,13 @@
 
 This is the canonical, revised exposition of the mathematics behind chrono-pi.
 
-The Flashback posts are historical originals. They establish provenance and show how the ideas developed, including earlier formulations and corrections. The wiki is the **Source of Truth** for the current mathematical model. Corrected results are stated directly, established prior art is identified explicitly, and implementation is used as evidence of operationalization.
+The Flashback posts are historical originals. They establish provenance and show how the ideas developed, including earlier formulations and corrections. <a name="cite-4"></a>[[4]](#ref-4) The wiki is the **Source of Truth** for the current mathematical model. Corrected results are stated directly, established prior art is identified explicitly, and implementation is used as evidence of operationalization. <a name="cite-5"></a>[[5]](#ref-5)
 
 ## Introduction — perfect π-days
 
 **Perfect π-days** defines the base problem: an absolute day is read through a specified calendar and a specified date-reading rule. A hit occurs when the resulting digit sequence matches the chosen prefix of π.
 
-JDN is the common object. Calendar dates are different readings of the same absolute day.
+JDN is the common object. Calendar dates are different readings of the same absolute day. <a name="cite-1"></a>[[1]](#ref-1)
 
 ## Theorem 1 — the Calendar Collision Theorem
 
@@ -32,7 +32,7 @@ The original Swedish name is **Tibiasatsen**.
 
 The theorem addresses what the static calendar core does not: endogenous memory.
 
-If all information that can still affect the future has a finite state representation, the existence of an infinite full-rate run reduces to the existence of a reachable full-rate cycle in a finite directed graph.
+If all information that can still affect the future has a finite state representation, the existence of an infinite full-rate run reduces to the existence of a reachable full-rate cycle in a finite directed graph. <a name="cite-2"></a>[[2]](#ref-2)
 
 The canonical page therefore combines reuse budgets, exogenous and endogenous state, the full-rate graph, the finiteness reduction, future equivalence, false flashbacks, semantic versioning, and operationalization in chrono-pi.
 
@@ -58,8 +58,12 @@ The canonical page therefore combines reuse budgets, exogenous and endogenous st
 
 ## References and provenance
 
-- N. Dershowitz & E. M. Reingold, *Calendrical Calculations*, Cambridge University Press.
-- C. Baier & J.-P. Katoen, *Principles of Model Checking*, MIT Press, 2008.
-- R. Tarjan, “Depth-First Search and Linear Graph Algorithms”, *SIAM Journal on Computing* 1(2), 1972, 146–160.
-- Historical Flashback posts are linked from the corresponding theorem pages.
-- Implementation: https://github.com/GeGGe01/chrono-pi
+<a name="ref-1"></a>**[1]** N. Dershowitz & E. M. Reingold, *Calendrical Calculations*, Cambridge University Press. [↩](#cite-1)
+
+<a name="ref-2"></a>**[2]** C. Baier & J.-P. Katoen, *Principles of Model Checking*, MIT Press, 2008. [↩](#cite-2)
+
+**[3]** R. Tarjan, “Depth-First Search and Linear Graph Algorithms”, *SIAM Journal on Computing* 1(2), 1972, 146–160.
+
+<a name="ref-4"></a>**[4]** Historical Flashback posts are linked from the corresponding theorem pages. [↩](#cite-4)
+
+<a name="ref-5"></a>**[5]** Implementation: https://github.com/GeGGe01/chrono-pi [↩](#cite-5)
