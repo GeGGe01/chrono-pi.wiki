@@ -56,7 +56,7 @@ $$
 
 finns ingen långsiktig slack. Då reduceras en fulltaktsloop efter en ändlig transient till ett exact $X$-cover av heltalen med restklasser.
 
-Detta specialfall ligger nära litteraturen om exact covering systems och Pinwheel Covering. [3][4]
+Detta specialfall ligger nära litteraturen om exact covering systems och Pinwheel Covering. <a name="cite-3"></a>[[3]](#ref-3)<a name="cite-4"></a>[[4]](#ref-4)
 
 ## Exogent och endogent tillstånd
 
@@ -89,7 +89,7 @@ Om
 1. omvärldens framtidsrelevanta tillstånd har en ändlig representation, och
 2. det endogena framtidsrelevanta minnet är ändligt,
 
-då är systemet självbärande vid takt $X$ om och endast om fulltaktsgrafen innehåller en riktad cykel som är nåbar från starttillståndet via enbart fulltaktsövergångar. [1]
+då är systemet självbärande vid takt $X$ om och endast om fulltaktsgrafen innehåller en riktad cykel som är nåbar från starttillståndet via enbart fulltaktsövergångar. <a name="cite-1"></a>[[1]](#ref-1)
 
 ![The Flashback Theorem — en nåbar fulltaktscykel i det framtidsrelevanta tillståndsrummet](https://raw.githubusercontent.com/GeGGe01/chrono-pi/wiki-canonical/wiki/assets/flashback-cycle.svg)
 
@@ -173,7 +173,7 @@ $$
 
 tillstånd.
 
-Oändligheten är undanröjd som logiskt problem, men tillståndsexplosionen finns kvar som algoritmiskt problem. När grafen är explicit kan cykliska starkt sammanhängande komponenter hittas med standardalgoritmer. [2]
+Oändligheten är undanröjd som logiskt problem, men tillståndsexplosionen finns kvar som algoritmiskt problem. När grafen är explicit kan cykliska starkt sammanhängande komponenter hittas med standardalgoritmer. <a name="cite-2"></a>[[2]](#ref-2)
 
 Hårdheten försvann inte. Den flyttade igen.
 
@@ -191,12 +191,12 @@ Det är inte den fulla dynamiska satsen, eftersom kalenderträffar inte förbruk
 
 ## Prior art och referenser
 
-1. C. Baier & J.-P. Katoen, *Principles of Model Checking*, MIT Press, 2008. Finite-state transition systems, reachability och liveness.
-2. R. Tarjan, “Depth-First Search and Linear Graph Algorithms”, *SIAM Journal on Computing* 1(2), 1972, 146–160. DOI: 10.1137/0201010.
-3. M. A. Berger, A. Felzenbaum & A. S. Fraenkel, “Lattice parallelotopes and disjoint covering systems”, *Discrete Mathematics* 65(1), 1987, 23–46.
-4. A. Kawamura & Y. Kobayashi, “A Computer-Assisted Proof of the Optimal Density Bound for Pinwheel Covering”, ESA 2026, LIPIcs 388, Article 83. DOI: 10.4230/LIPIcs.ESA.2026.83.
-5. Y. Kobayashi, B. Lin & J. Swernofsky, “Hardness and fixed parameter tractability for pinwheel scheduling problems”, *Theoretical Computer Science* 1077 (2026), 115998.
-6. Historiska original: https://www.flashback.org/sp95761587 , https://www.flashback.org/sp95761781 , https://www.flashback.org/sp95794353
+<a name="ref-1"></a>**[1]** C. Baier & J.-P. Katoen, *Principles of Model Checking*, MIT Press, 2008. Finite-state transition systems, reachability och liveness. [↩](#cite-1)
+<a name="ref-2"></a>**[2]** R. Tarjan, “Depth-First Search and Linear Graph Algorithms”, *SIAM Journal on Computing* 1(2), 1972, 146–160. DOI: 10.1137/0201010. [↩](#cite-2)
+<a name="ref-3"></a>**[3]** M. A. Berger, A. Felzenbaum & A. S. Fraenkel, “Lattice parallelotopes and disjoint covering systems”, *Discrete Mathematics* 65(1), 1987, 23–46. [↩](#cite-3)
+<a name="ref-4"></a>**[4]** A. Kawamura & Y. Kobayashi, “A Computer-Assisted Proof of the Optimal Density Bound for Pinwheel Covering”, ESA 2026, LIPIcs 388, Article 83. DOI: 10.4230/LIPIcs.ESA.2026.83. [↩](#cite-4)
+**[5]** Y. Kobayashi, B. Lin & J. Swernofsky, “Hardness and fixed parameter tractability for pinwheel scheduling problems”, *Theoretical Computer Science* 1077 (2026), 115998.
+**[6]** Historiska original: https://www.flashback.org/sp95761587 , https://www.flashback.org/sp95761781 , https://www.flashback.org/sp95794353
 
 ### Avgränsning
 

@@ -42,7 +42,7 @@ $$
 a\equiv b\pmod d.
 $$
 
-This is exactly the compatibility condition in the generalized Chinese Remainder Theorem. [1]
+This is exactly the compatibility condition in the generalized Chinese Remainder Theorem. <a name="cite-1"></a>[[1]](#ref-1)
 
 Every compatible pair $(a,b)$ determines one witness class modulo $L$:
 
@@ -75,7 +75,7 @@ $$
 
 for integers $x,y$.
 
-Bézout's identity states that this is possible exactly when [1]
+Bézout's identity states that this is possible exactly when [[1]](#ref-1)
 
 $$
 \gcd(P,Q)\mid C.
@@ -101,7 +101,7 @@ $$
 
 ## Gregorian and tabular Hijri example
 
-For the specified π-reading model, the effective day periods are [2]
+For the specified π-reading model, the effective day periods are <a name="cite-2"></a>[[2]](#ref-2)
 
 $$
 P_G=146\,097
@@ -163,11 +163,11 @@ The Calendar Collision Theorem is therefore the two-system case of a more genera
 
 ## References and provenance
 
-1. T. M. Apostol, *Introduction to Analytic Number Theory*, Springer, 1976. Congruences, Bézout's identity, and CRT.
-2. E. M. Reingold & N. Dershowitz, *Calendrical Calculations: The Ultimate Edition*, Cambridge University Press, 2018.
-3. Historical origins: https://www.flashback.org/sp95159861 and https://www.flashback.org/sp95160335
-4. CRT implementation: https://github.com/GeGGe01/chrono-pi/blob/1f77a11c6603dfbb2f4e05f1721a95767732e97b/packages/engine/src/residue/crt.ts
-5. Gear compilation: https://github.com/GeGGe01/chrono-pi/blob/1f77a11c6603dfbb2f4e05f1721a95767732e97b/packages/engine/src/residue/compile.ts
+<a name="ref-1"></a>**[1]** T. M. Apostol, *Introduction to Analytic Number Theory*, Springer, 1976. Congruences, Bézout's identity, and CRT. [↩](#cite-1)
+<a name="ref-2"></a>**[2]** E. M. Reingold & N. Dershowitz, *Calendrical Calculations: The Ultimate Edition*, Cambridge University Press, 2018. [↩](#cite-2)
+**[3]** Historical origins: https://www.flashback.org/sp95159861 and https://www.flashback.org/sp95160335
+**[4]** CRT implementation: https://github.com/GeGGe01/chrono-pi/blob/1f77a11c6603dfbb2f4e05f1721a95767732e97b/packages/engine/src/residue/crt.ts
+**[5]** Gear compilation: https://github.com/GeGGe01/chrono-pi/blob/1f77a11c6603dfbb2f4e05f1721a95767732e97b/packages/engine/src/residue/compile.ts
 
 ---
 

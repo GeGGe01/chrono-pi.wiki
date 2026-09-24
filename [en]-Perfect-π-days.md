@@ -34,7 +34,7 @@ The rules must be fixed before the search. Otherwise the representation can be c
 
 The same JDN can have different date labels in different calendars.
 
-Two calendar hits can therefore differ textually while referring to the same absolute day. Chrono-pi treats calendars as readings on top of JDN, not as separate time axes. [1]
+Two calendar hits can therefore differ textually while referring to the same absolute day. Chrono-pi treats calendars as readings on top of JDN, not as separate time axes. <a name="cite-1"></a>[[1]](#ref-1)
 
 ## From dates to periodicity
 
@@ -60,9 +60,9 @@ They are not value judgments. A day has more simultaneous readings, not higher m
 
 ## References and provenance
 
-1. E. M. Reingold & N. Dershowitz, *Calendrical Calculations: The Ultimate Edition*, Cambridge University Press, 2018.
-2. Historical origin: https://www.flashback.org/sp95150062
-3. Implementation and reading rules: https://github.com/GeGGe01/chrono-pi
+<a name="ref-1"></a>**[1]** E. M. Reingold & N. Dershowitz, *Calendrical Calculations: The Ultimate Edition*, Cambridge University Press, 2018. [↩](#cite-1)
+**[2]** Historical origin: https://www.flashback.org/sp95150062
+**[3]** Implementation and reading rules: https://github.com/GeGGe01/chrono-pi
 
 ---
 

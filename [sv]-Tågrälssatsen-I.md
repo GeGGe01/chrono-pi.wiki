@@ -127,7 +127,7 @@ Bygg konfliktgrafen $G$:
 - en nod per periodiskt system,
 - en kant mellan två noder om systemen någon gång kan vara aktiva samtidigt.
 
-Det minsta antalet fasta resurser är då [1]
+Det minsta antalet fasta resurser är då <a name="cite-1"></a>[[1]](#ref-1)
 
 $$
 \chi(G),
@@ -177,10 +177,10 @@ Tågrälssatsen I anger kapacitetsvillkoret. Tågrälssatsen II avgör vilka sys
 
 ## Referenser och proveniens
 
-1. D. B. West, *Introduction to Graph Theory*, 2nd ed., Prentice Hall, 2001. Konfliktgrafer och kromatiskt tal.
-2. Historiskt original: https://www.flashback.org/sp95456759
-3. Prior-art-kommentar till originalet: https://www.flashback.org/sp95742623
-4. Operationalisering av perioder/rester: https://github.com/GeGGe01/chrono-pi
+<a name="ref-1"></a>**[1]** D. B. West, *Introduction to Graph Theory*, 2nd ed., Prentice Hall, 2001. Konfliktgrafer och kromatiskt tal. [↩](#cite-1)
+**[2]** Historiskt original: https://www.flashback.org/sp95456759
+**[3]** Prior-art-kommentar till originalet: https://www.flashback.org/sp95742623
+**[4]** Operationalisering av perioder/rester: https://github.com/GeGGe01/chrono-pi
 
 ---
 
